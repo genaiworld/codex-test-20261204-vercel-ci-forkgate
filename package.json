@@ -1,0 +1,8 @@
+{
+  "name": "codex-test-vercel-ci-private",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@11.21.3",
+  "scripts": {"test": "node -e \"console.log(require('fs').readFileSync('ci-data.txt','utf8').trim())\""},
+  "devDependencies": {"turbo": "2.11.7"}
+}
